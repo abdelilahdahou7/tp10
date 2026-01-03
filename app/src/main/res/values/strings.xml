@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Banque Mobile</string>
+    <string name="add_account">Ajouter un compte</string>
+    <string name="loading">Chargement...</string>
+</resources>
